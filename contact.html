@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Contact Desynr | Let's Build Something Extraordinary Together</title>
+  <meta name="description" content="Ready to elevate your brand? Contact Desynr for a consultation. We help brands in Pune and beyond achieve digital excellence through strategy and design.">
+  <link rel="canonical" href="https://desynr.studio/contact.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://desynr.studio/contact.html">
+  <meta property="og:title" content="Contact Desynr | Let's Build Something Extraordinary Together">
+  <meta property="og:description" content="Ready to elevate your brand? Contact Desynr for a consultation. We help brands in Pune and beyond achieve digital excellence through strategy and design.">
+  <meta property="og:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://desynr.studio/contact.html">
+  <meta property="twitter:title" content="Contact Desynr | Let's Build Something Extraordinary Together">
+  <meta property="twitter:description" content="Ready to elevate your brand? Contact Desynr for a consultation. We help brands in Pune and beyond achieve digital excellence through strategy and design.">
+  <meta property="twitter:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Desynr",
+    "image": "https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png",
+    "@id": "https://desynr.studio",
+    "url": "https://desynr.studio",
+    "telephone": "on request",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pune",
+      "addressRegion": "MH",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 18.5204,
+      "longitude": 73.8567
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  }
+  </script>
+
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#FF5C00">
+
+  <!-- Tailwind CSS CDN with plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Custom Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              accent: '#FF5C00',
+              light: '#f8fafc'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .delay-100 { animation-delay: 100ms; }
+    .delay-200 { animation-delay: 200ms; }
+    .delay-300 { animation-delay: 300ms; }
+
+    .service-card {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+    }
+    
+    input:checked + span {
+      background-color: #FF5C00;
+      color: white;
+      border-color: #FF5C00;
+    }
+
+    .faq-item[open] summary svg {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+<!-- Header -->
+<header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-[200]" data-purpose="site-header">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center py-5">
+      <!-- Logo (Left) -->
+      <div class="flex items-center justify-start">
+        <a href="index.html" class="flex items-center">
+          <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-10 w-auto">
+        </a>
+      </div>
+      
+      <!-- Nav (Center) -->
+      <nav class="hidden md:flex justify-center items-center space-x-8 lg:space-x-12">
+        <div class="group py-5 static">
+          <button id="services-trigger" class="flex items-center text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition">
+            Services
+            <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+          </button>
+          <div id="services-menu" class="absolute top-[calc(100%+0px)] left-4 sm:left-6 lg:left-8 right-4 sm:right-6 lg:right-8 bg-white rounded-md shadow-2xl border border-slate-100 overflow-hidden opacity-0 invisible -translate-y-4 transition-all duration-300 z-[300]">
+            <div class="px-8 py-10 lg:p-12">
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10">
+                <a href="brand-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Brand Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Brands that stand out in crowded markets and stay relevant over time.</p>
+                </a>
+                <a href="digital-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Clear roadmaps for growth. Performance today, brand strength tomorrow.</p>
+                </a>
+                <a href="social-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Social Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Engage. Influence. Convert. Repeat.</p>
+                </a>
+                <a href="content-creation-films.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Content Creation & Film</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Stories that capture attention and convert it into action.</p>
+                </a>
+                <a href="digital-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Every budget optimised for reach, impact, and returns.</p>
+                </a>
+                <a href="tech-platforms.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Tech Platforms</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Websites, mobile apps, marketing automation, AI-led solutions, and web services.</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="about.html">About</a>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="work.html">Our Work</a>
+      </nav>
+      
+      <!-- Contact (Right) -->
+      <div class="flex items-center justify-end space-x-6">
+        <a href="contact.html" class="hidden sm:flex items-center group bg-[#DE5E44] text-white pl-6 pr-2 py-2 rounded-full text-[15px] font-medium hover:bg-[#c9533a] hover:shadow-lg transform transition-all duration-300 hover:scale-[1.03] active:scale-95">
+          <span>Contact us</span>
+          <span class="ml-3 bg-white text-[#DE5E44] rounded-full w-8 h-8 flex items-center justify-center transition-all duration-300 group-hover:rotate-45 group-hover:scale-110 shadow-sm">
+             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7V17" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:text-[#DE5E44] transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Mobile Menu Drawer (Overlay) -->
+<div id="mobile-menu" class="fixed inset-0 bg-brand-dark z-[250] transform translate-x-full transition-transform duration-500 md:hidden flex flex-col">
+  <div class="p-6 flex justify-between items-center bg-white border-b border-slate-100">
+    <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-8 w-auto">
+    <button id="mobile-menu-close" class="p-2 text-slate-900">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+    </button>
+  </div>
+  <div class="flex-1 overflow-y-auto px-6 py-12 bg-brand-dark text-white">
+    <nav class="space-y-10">
+      <div class="group">
+        <a href="index.html" class="text-4xl font-black text-white hover:text-brand-accent transition inline-block">Home</a>
+      </div>
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mb-4">Our Expertise</h4>
+        <div class="grid grid-cols-1 gap-y-4">
+          <a href="brand-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Brand Strategy</a>
+          <a href="digital-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Strategy</a>
+          <a href="social-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Social Media</a>
+          <a href="content-creation-films.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Content Creation</a>
+          <a href="digital-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Media</a>
+          <a href="tech-platforms.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Tech Platforms</a>
+        </div>
+      </div>
+      <div class="flex flex-col space-y-6 border-t border-white/10 pt-10">
+        <a href="work.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Projects</a>
+        <a href="about.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">About Us</a>
+        <a href="contact.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Contact Us</a>
+      </div>
+    </nav>
+    <div class="mt-20 pt-10 border-t border-white/10">
+      <p class="text-slate-500 text-sm mb-6">Ready to start something brilliant?</p>
+      <a href="contact.html" class="block w-full bg-brand-accent text-white text-center py-5 rounded-2xl font-bold text-lg hover:bg-orange-600 transition shadow-xl shadow-brand-accent/20">Let's Talk</a>
+    </div>
+  </div>
+</div>
+<!-- END: MainHeader -->
+<main>
+  <!-- Hero Section -->
+  <!-- Hero Section -->
+  <section class="pt-32 sm:pt-48 pb-12 sm:pb-20 bg-[#FAFAFA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8">
+      <h1 class="text-6xl sm:text-[7rem] md:text-[9.5rem] font-medium tracking-tight text-slate-900 leading-none flex items-baseline justify-center animate-fade-in">
+        Contact Us<span class="bg-[#FC7B5E] inline-block w-[14px] h-[14px] sm:w-[22px] sm:h-[22px] md:w-[26px] md:h-[26px] rounded-[1px] md:rounded-sm relative ml-1 sm:ml-2 md:ml-3"></span>
+      </h1>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="py-12 sm:py-20 bg-[#FAFAFA]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-12 gap-12 sm:gap-16 lg:gap-24 items-start">
+        
+        <!-- Left Column: Contact Info -->
+        <div class="lg:col-span-5 space-y-10 sm:space-y-12 animate-fade-in delay-300">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mb-6 sm:mb-8 text-center lg:text-left">Direct Contact</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 sm:gap-8">
+              <!-- Email -->
+              <div class="flex flex-col sm:flex-row items-center sm:items-start group text-center sm:text-left">
+                <div class="w-12 h-12 bg-slate-50 rounded-2xl flex items-center justify-center text-slate-600 group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+                <div class="sm:ml-6 mt-4 sm:mt-0">
+                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Business Email</p>
+                  <a href="mailto:desynrstudio@gmail.com" class="text-lg sm:text-xl font-bold text-slate-900 hover:text-brand-accent transition">desynrstudio@gmail.com</a>
+                </div>
+              </div>
+              <!-- Phone -->
+              <div class="flex flex-col sm:flex-row items-center sm:items-start group text-center sm:text-left">
+                <div class="w-12 h-12 bg-slate-50 rounded-2xl flex items-center justify-center text-slate-600 group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+                <div class="sm:ml-6 mt-4 sm:mt-0">
+                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Phone Number</p>
+                  <p class="text-lg sm:text-xl font-bold text-slate-900 underline decoration-slate-200">on request</p>
+                </div>
+              </div>
+              <!-- Location -->
+              <div class="flex flex-col sm:flex-row items-center sm:items-start group text-center sm:text-left">
+                <div class="w-12 h-12 bg-slate-50 rounded-2xl flex items-center justify-center text-slate-600 group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+                <div class="sm:ml-6 mt-4 sm:mt-0">
+                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Our Location</p>
+                  <p class="text-lg sm:text-xl font-bold text-slate-900">Pune, MH, India</p>
+                </div>
+              </div>
+              <!-- Working Hours -->
+              <div class="flex flex-col sm:flex-row items-center sm:items-start group text-center sm:text-left">
+                <div class="w-12 h-12 bg-slate-50 rounded-2xl flex items-center justify-center text-slate-600 group-hover:bg-brand-accent group-hover:text-white transition-all duration-300">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+                <div class="sm:ml-6 mt-4 sm:mt-0">
+                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Working Hours</p>
+                  <p class="text-lg sm:text-xl font-bold text-slate-900">Mon - Fri: 9am - 6pm IST</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Inquiry -->
+          <div class="bg-brand-dark p-8 rounded-[2rem] text-white overflow-hidden relative group">
+             <div class="relative z-10">
+               <h3 class="text-2xl font-bold mb-4">Quick WhatsApp Inquiry</h3>
+               <p class="text-slate-400 mb-8 max-w-xs">Need a faster response? Reach out directly via WhatsApp for a quick chat about your project.</p>
+               <a href="https://wa.me/#" class="inline-flex items-center px-6 py-3 bg-[#25D366] text-white rounded-full font-bold hover:shadow-lg transition group-hover:scale-105 duration-300">
+                 <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.558 0 11.897-5.335 11.9-11.894a11.83 11.83 0 00-3.483-8.413z"/></svg>
+                 WhatsApp Us
+               </a>
+               <p class="text-xs text-slate-500 mt-4 italic font-medium">We typically respond within 24 hours.</p>
+             </div>
+             <!-- Background Accents -->
+             <div class="absolute -right-16 -top-16 w-48 h-48 bg-brand-accent/20 rounded-full filter blur-3xl pointer-events-none group-hover:bg-brand-accent/30 transition-colors"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Form -->
+        <div class="lg:col-span-7 bg-white/50 backdrop-blur-sm sm:rounded-[2rem] p-6 sm:p-10 md:p-14 border border-slate-200 animate-fade-in delay-200 shadow-sm">
+          <form action="#" class="space-y-6 sm:space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+              <!-- Full Name -->
+              <div>
+                <label for="name" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 placeholder:text-slate-300 text-sm sm:text-base" required>
+              </div>
+              <!-- Company Name -->
+              <div>
+                <label for="company" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Company</label>
+                <input type="text" id="company" name="company" placeholder="Example Inc." class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 placeholder:text-slate-300 text-sm sm:text-base">
+              </div>
+              <!-- Email -->
+              <div>
+                <label for="email" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 placeholder:text-slate-300 text-sm sm:text-base" required>
+              </div>
+              <!-- Phone -->
+              <div>
+                <label for="phone" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 placeholder:text-slate-300 text-sm sm:text-base">
+              </div>
+            </div>
+
+            <!-- Service Selection -->
+            <div>
+              <p class="text-xs font-bold text-slate-900 mb-6 uppercase tracking-widest">What do you need?</p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="branding" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">Branding</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="web-design" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">Web Design</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="social-media" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">Social Media</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="digital-marketing" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">Marketing</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="seo" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">SEO</span>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="checkbox" name="service" value="performance" class="hidden">
+                  <span class="service-card block text-center py-3 px-2 sm:px-4 rounded-xl border border-slate-100 text-[10px] sm:text-sm font-bold text-slate-600 hover:border-brand-accent hover:text-brand-accent transition">Performance</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Budget Range -->
+            <div>
+              <label for="budget" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Budget (INR)</label>
+              <div class="relative">
+                <select id="budget" name="budget" class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 appearance-none text-sm sm:text-base font-medium">
+                  <option value="" disabled selected>Select a range</option>
+                  <option value="0-10000">0 - 10,000</option>
+                  <option value="10000-20000">10,000 - 20,000</option>
+                  <option value="20000-40000">20,000 - 40,000</option>
+                  <option value="40000-50000">40,000 - 50,000</option>
+                  <option value="50000+">50,000+</option>
+                </select>
+                <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none">
+                  <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Details -->
+            <div>
+              <label for="details" class="block text-xs font-bold text-slate-900 mb-3 uppercase tracking-widest">Tell us more</label>
+              <textarea id="details" name="details" rows="4" placeholder="Briefly describe your project goals..." class="w-full bg-slate-50 border-transparent rounded-xl sm:rounded-2xl p-4 focus:bg-white focus:ring-2 focus:ring-brand-accent/20 focus:border-brand-accent transition duration-300 placeholder:text-slate-300 text-sm sm:text-base" required></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full py-5 sm:py-6 bg-brand-accent text-white rounded-xl sm:rounded-2xl font-black text-lg shadow-xl shadow-brand-accent/30 hover:shadow-2xl hover:shadow-brand-accent/40 transition-all duration-300 transform hover:-translate-y-1 active:scale-95">
+              Launch Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-24 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16 animate-fade-in">
+        <h2 class="text-4xl md:text-5xl font-black text-slate-900 tracking-tight mb-4">Frequently Asked <span class="text-brand-accent">Questions</span></h2>
+        <p class="text-slate-500 text-lg">Everything you need to know about working with Desynr.</p>
+      </div>
+
+      <div class="space-y-4 animate-fade-in delay-100">
+        <!-- FAQ 1 -->
+        <details class="faq-item group bg-white rounded-3xl border border-slate-100 overflow-hidden transition-all duration-300">
+          <summary class="flex justify-between items-center p-6 md:p-8 cursor-pointer list-none">
+            <span class="text-lg md:text-xl font-bold text-slate-900">What is the typical timeline for a branding project?</span>
+            <svg class="w-6 h-6 text-slate-400 group-hover:text-brand-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </summary>
+          <div class="px-6 md:px-8 pb-8">
+            <p class="text-slate-500 leading-relaxed">Most branding projects take between 4 to 8 weeks depending on the complexity and scope. This includes research, strategy, visual identity development, and collateral design.</p>
+          </div>
+        </details>
+        <!-- FAQ 2 -->
+        <details class="faq-item group bg-white rounded-3xl border border-slate-100 overflow-hidden transition-all duration-300">
+          <summary class="flex justify-between items-center p-6 md:p-8 cursor-pointer list-none">
+            <span class="text-lg md:text-xl font-bold text-slate-900">How do you handle pricing?</span>
+            <svg class="w-6 h-6 text-slate-400 group-hover:text-brand-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </summary>
+          <div class="px-6 md:px-8 pb-8">
+            <p class="text-slate-500 leading-relaxed">Our pricing is project-based. After our initial discovery call, we'll provide a tailored proposal with clear deliverables and investment options based on your specific goals and requirements.</p>
+          </div>
+        </details>
+        <!-- FAQ 3 -->
+        <details class="faq-item group bg-white rounded-3xl border border-slate-100 overflow-hidden transition-all duration-300">
+          <summary class="flex justify-between items-center p-6 md:p-8 cursor-pointer list-none">
+            <span class="text-lg md:text-xl font-bold text-slate-900">Do you offer ongoing maintenance for websites?</span>
+            <svg class="w-6 h-6 text-slate-400 group-hover:text-brand-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </summary>
+          <div class="px-6 md:px-8 pb-8">
+            <p class="text-slate-500 leading-relaxed">Yes, we offer ongoing maintenance and support packages to ensure your digital platforms remain performant, secure, and up-to-date.</p>
+          </div>
+        </details>
+        <!-- FAQ 4 -->
+        <details class="faq-item group bg-white rounded-3xl border border-slate-100 overflow-hidden transition-all duration-300">
+          <summary class="flex justify-between items-center p-6 md:p-8 cursor-pointer list-none">
+            <span class="text-lg md:text-xl font-bold text-slate-900">What is the onboarding process like?</span>
+            <svg class="w-6 h-6 text-slate-400 group-hover:text-brand-accent transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </summary>
+          <div class="px-6 md:px-8 pb-8">
+            <p class="text-slate-500 leading-relaxed">Once the proposal is signed, we kick off with a discovery session to dive deep into your brand's DNA. You'll be introduced to your dedicated team and get access to our project management ecosystem for real-time updates.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-24 bg-brand-dark text-white overflow-hidden relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <h2 class="text-4xl md:text-6xl font-black mb-8 animate-fade-in">Ready to start your <br class="hidden md:block"> transformation?</h2>
+      <p class="text-xl text-slate-400 mb-12 max-w-xl mx-auto animate-fade-in delay-100">Don't settle for ordinary. Let's create an extraordinary impact for your brand today.</p>
+      <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in delay-200">
+        <a href="mailto:desynrstudio@gmail.com" class="w-full sm:w-auto px-10 py-5 bg-brand-accent text-white rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-brand-accent/30 transition transform hover:-translate-y-1">Send an Email</a>
+        <a href="https://wa.me/#" class="w-full sm:w-auto px-10 py-5 bg-white text-brand-dark rounded-full font-bold text-lg hover:shadow-2xl transition transform hover:-translate-y-1">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <!-- Decor -->
+    <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-brand-accent/10 to-transparent pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-1/3 h-full bg-gradient-to-r from-blue-500/10 to-transparent pointer-events-none"></div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-brand-dark text-white pt-32 pb-20 overflow-hidden border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-20 pb-20 border-b border-white/10">
+      <div>
+        <h2 class="text-5xl md:text-7xl font-bold mb-10 tracking-tight">Let's create<br>impact together.</h2>
+        <a href="mailto:desynrstudio@gmail.com" class="text-2xl md:text-4xl font-medium border-b-2 border-brand-accent pb-2 hover:text-brand-accent transition">desynrstudio@gmail.com</a>
+      </div>
+      <div class="grid grid-cols-2 gap-10">
+        <div class="space-y-6">
+          <h4 class="text-slate-400 font-bold uppercase tracking-widest text-xs">Navigation</h4>
+          <ul class="space-y-4 text-lg">
+            <li><a href="index.html" class="hover:text-brand-accent transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-brand-accent transition">About Us</a></li>
+            <li><a href="index.html#projects" class="hover:text-brand-accent transition">Projects</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Careers</a></li>
+          </ul>
+        </div>
+        <div class="space-y-6">
+          <h4 class="text-slate-400 font-bold uppercase tracking-widest text-xs">Connect</h4>
+          <ul class="space-y-4 text-lg">
+            <li><a href="#" class="hover:text-brand-accent transition">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Instagram</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Dribbble</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Behance</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="pt-10 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+      <p>&copy; 2026 Desynr Agency. All rights reserved.</p>
+      <div class="flex space-x-8 mt-4 md:mt-0">
+        <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+        <a href="terms-of-service.html" class="hover:text-white transition">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Services Dropdown Logic
+  const trigger = document.getElementById('services-trigger');
+  const menu = document.getElementById('services-menu');
+  let isMenuOpen = false;
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    isMenuOpen = !isMenuOpen;
+    if (isMenuOpen) {
+      menu.classList.remove('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.add('opacity-100', 'visible', 'translate-y-0');
+    } else {
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (isMenuOpen && !menu.contains(e.target)) {
+      isMenuOpen = false;
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    }
+  });
+
+  // Mobile Menu Logic
+  const mobileToggle = document.getElementById('mobile-menu-toggle');
+  const mobileClose = document.getElementById('mobile-menu-close');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileToggle.addEventListener('click', () => {
+    mobileMenu.classList.remove('translate-x-full');
+  });
+
+  mobileClose.addEventListener('click', () => {
+    mobileMenu.classList.add('translate-x-full');
+  });
+
+  // Fade-in Intersection Observer
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = "1";
+        entry.target.classList.add('animate-fade-in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.animate-fade-in').forEach(el => {
+    el.style.opacity = "0";
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>

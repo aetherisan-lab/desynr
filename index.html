@@ -1,0 +1,690 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Desynr | Creative Agency Specializing in Branding & Digital Excellence</title>
+  <meta name="description" content="Desynr is a leading creative agency in Pune specializing in brand strategy, digital experiences, and results-driven marketing solutions for modern brands.">
+  <link rel="canonical" href="https://desynr.studio/index.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://desynr.studio/index.html">
+  <meta property="og:title" content="Desynr | Creative Agency Specializing in Branding & Digital Excellence">
+  <meta property="og:description" content="Desynr is a leading creative agency in Pune specializing in brand strategy, digital experiences, and results-driven marketing solutions for modern brands.">
+  <meta property="og:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://desynr.studio/index.html">
+  <meta property="twitter:title" content="Desynr | Creative Agency Specializing in Branding & Digital Excellence">
+  <meta property="twitter:description" content="Desynr is a leading creative agency in Pune specializing in brand strategy, digital experiences, and results-driven marketing solutions for modern brands.">
+  <meta property="twitter:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Desynr",
+    "url": "https://desynr.studio",
+    "logo": "https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "desynrstudio@gmail.com",
+      "contactType": "customer service"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/desynr",
+      "https://www.instagram.com/desynr"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "url": "https://desynr.studio/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://desynr.studio/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#FF5C00">
+
+<!-- Tailwind CSS CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Custom Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0f172a', // Dark blue/black for buttons and text
+              accent: '#FF5C00', // Orange for accents
+              light: '#f8fafc'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-gradients">
+    .hero-glow {
+      background: radial-gradient(circle, rgba(255, 92, 0, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+    }
+    .circle-bg {
+      background: #1e293b;
+      border-radius: 50%;
+    }
+    /* Smooth transition for scroll effect */
+    #skills-track-1, #skills-track-2 {
+      will-change: transform;
+      transition: transform 0.1s ease-out;
+    }
+    /* Marquee Animation */
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 20s linear infinite;
+    }
+    /* Snake Loop Animation for Logos */
+    @keyframes snake-horizontal {
+      0% { left: -200px; transform: scale(1); }
+      45% { left: 100%; transform: scale(1); }
+      47.5% { left: 105%; transform: scale(0.9); }
+      50% { left: 100%; transform: translate(0, 100px) scale(1); }
+      95% { left: -200px; transform: translate(0, 100px) scale(1); }
+      97.5% { left: -250px; transform: translate(0, 50px) scale(0.9); }
+      100% { left: -200px; transform: translate(0, 0) scale(1); }
+    }
+    .snake-item {
+      position: absolute;
+      animation: snake-horizontal 25s linear infinite;
+      height: 64px;
+      width: auto;
+      object-fit: contain;
+      will-change: left, transform;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+<!-- BEGIN: MainHeader -->
+<header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-[200]" data-purpose="site-header">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center py-5">
+      <!-- Logo (Left) -->
+      <div class="flex items-center justify-start">
+        <a href="index.html" class="flex items-center">
+          <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-10 w-auto">
+        </a>
+      </div>
+      
+      <!-- Nav (Center) -->
+      <nav class="hidden md:flex justify-center items-center space-x-8 lg:space-x-12">
+        <div class="group py-5 static">
+          <button id="services-trigger" class="flex items-center text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition">
+            Services
+            <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+          </button>
+          <div id="services-menu" class="absolute top-[calc(100%+0px)] left-4 sm:left-6 lg:left-8 right-4 sm:right-6 lg:right-8 bg-white rounded-md shadow-2xl border border-slate-100 overflow-hidden opacity-0 invisible -translate-y-4 transition-all duration-300 z-[300]">
+            <div class="px-8 py-10 lg:p-12">
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10">
+                <a href="brand-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Brand Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Brands that stand out in crowded markets and stay relevant over time.</p>
+                </a>
+                <a href="digital-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Clear roadmaps for growth. Performance today, brand strength tomorrow.</p>
+                </a>
+                <a href="social-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Social Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Engage. Influence. Convert. Repeat.</p>
+                </a>
+                <a href="content-creation-films.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Content Creation & Film</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Stories that capture attention and convert it into action.</p>
+                </a>
+                <a href="digital-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Every budget optimised for reach, impact, and returns.</p>
+                </a>
+                <a href="tech-platforms.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Tech Platforms</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Websites, mobile apps, marketing automation, AI-led solutions, and web services.</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="about.html">About</a>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="work.html">Our Work</a>
+      </nav>
+      
+      <!-- Contact (Right) -->
+      <div class="flex items-center justify-end space-x-6">
+        <a href="contact.html" class="hidden sm:flex items-center group bg-[#DE5E44] text-white pl-6 pr-2 py-2 rounded-full text-[15px] font-medium hover:bg-[#c9533a] hover:shadow-lg transform transition-all duration-300 hover:scale-[1.03] active:scale-95">
+          <span>Contact us</span>
+          <span class="ml-3 bg-white text-[#DE5E44] rounded-full w-8 h-8 flex items-center justify-center transition-all duration-300 group-hover:rotate-45 group-hover:scale-110 shadow-sm">
+             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7V17" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:text-[#DE5E44] transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Mobile Menu Drawer (Overlay) -->
+<div id="mobile-menu" class="fixed inset-0 bg-brand-dark z-[250] transform translate-x-full transition-transform duration-500 md:hidden flex flex-col">
+  <div class="p-6 flex justify-between items-center bg-white border-b border-slate-100">
+    <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-8 w-auto">
+    <button id="mobile-menu-close" class="p-2 text-slate-900">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+    </button>
+  </div>
+  <div class="flex-1 overflow-y-auto px-6 py-12 bg-brand-dark text-white">
+    <nav class="space-y-10">
+      <div class="group">
+        <a href="index.html" class="text-4xl font-black text-white hover:text-brand-accent transition inline-block">Home</a>
+      </div>
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mb-4">Our Expertise</h4>
+        <div class="grid grid-cols-1 gap-y-4">
+          <a href="brand-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Brand Strategy</a>
+          <a href="digital-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Strategy</a>
+          <a href="social-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Social Media</a>
+          <a href="content-creation-films.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Content Creation</a>
+          <a href="digital-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Media</a>
+          <a href="tech-platforms.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Tech Platforms</a>
+        </div>
+      </div>
+      <div class="flex flex-col space-y-6 border-t border-white/10 pt-10">
+        <a href="work.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Projects</a>
+        <a href="about.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">About Us</a>
+        <a href="contact.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Contact Us</a>
+      </div>
+    </nav>
+    <div class="mt-20 pt-10 border-t border-white/10">
+      <p class="text-slate-500 text-sm mb-6">Ready to start something brilliant?</p>
+      <a href="contact.html" class="block w-full bg-brand-accent text-white text-center py-5 rounded-2xl font-bold text-lg hover:bg-orange-600 transition shadow-xl shadow-brand-accent/20">Let's Talk</a>
+    </div>
+  </div>
+</div>
+<!-- END: MainHeader -->
+<main>
+<!-- BEGIN: HeroSection -->
+<section class="relative overflow-hidden pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-20" data-purpose="hero-section">
+<!-- Background Glow Effect -->
+<div class="absolute top-0 right-0 w-1/2 h-full hero-glow -z-10 pointer-events-none hidden lg:block"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+<div class="grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
+<!-- Hero Text Content -->
+<div data-purpose="hero-text" class="text-center lg:text-left order-2 lg:order-1">
+<span class="inline-block text-[10px] font-bold tracking-[0.3em] text-brand-accent uppercase mb-3 sm:mb-4">Let's Create</span>
+<h1 class="text-[2.75rem] sm:text-5xl lg:text-6xl font-black text-slate-900 leading-[1.1] tracking-tighter mb-4 sm:mb-6">
+              Bright Ideas,<br>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 to-slate-600">Brilliant Results</span>
+</h1>
+<p class="text-base sm:text-lg text-slate-500 mb-6 sm:mb-8 max-w-lg leading-relaxed mx-auto lg:mx-0 font-medium">
+              Turn ideas into reality. Discover why businesses trust us with their marketing success through our innovative and data-driven approach.
+            </p>
+<div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-0 sm:mb-10">
+<a href="contact.html" class="w-full sm:w-auto bg-brand-dark text-white px-8 py-4 sm:py-5 rounded-full font-bold hover:shadow-2xl hover:bg-slate-800 transition-all duration-300 transform active:scale-95 text-center">
+                Make Your Mark
+</a>
+<a href="work.html" class="w-full sm:w-auto text-slate-900 hover:text-brand-accent font-bold px-8 py-4 transition-colors flex items-center justify-center gap-2">
+  View Portfolio
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+</a>
+</div>
+</div>
+<!-- Hero Image Content -->
+<div class="relative flex justify-center lg:justify-end order-1 lg:order-2" data-purpose="hero-visual">
+<div class="relative w-full max-w-[280px] sm:max-w-xl">
+<!-- Dark Circle Background -->
+<div class="absolute inset-0 m-auto circle-bg -z-10 opacity-100 w-[240px] h-[240px] sm:w-[400px] sm:h-[400px]"></div>
+<!-- Main Image -->
+<img alt="Desynr Team - Expert Creative Strategists" class="relative z-10 mx-auto w-full h-[320px] sm:h-[450px] object-contain transform scale-125 lg:scale-[1.4]" src="https://i.postimg.cc/qqwdJV2M/edited-photo.png" loading="eager">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- END: HeroSection -->
+<!-- BEGIN: MarqueeSection -->
+<section class="bg-black py-6 overflow-hidden border-y border-black" data-purpose="marquee-ticker">
+<div class="relative flex overflow-x-hidden">
+<div class="animate-marquee whitespace-nowrap flex items-center space-x-12 px-6">
+<!-- Item 1 -->
+<span class="text-white text-xl font-medium tracking-tight">Digital Strategy</span>
+<svg class="w-6 h-6 text-blue-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0l3.09 8.91L24 12l-8.91 3.09L12 24l-3.09-8.91L0 12l8.91-3.09z"></path></svg>
+<span class="text-white text-xl font-medium tracking-tight">Brand Strategy</span>
+<svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"></path><circle cx="9" cy="9" fill="currentColor" r="1"></circle><circle cx="15" cy="9" fill="currentColor" r="1"></circle></svg>
+<span class="text-white text-xl font-medium tracking-tight">Social Media</span>
+<svg class="w-6 h-6 text-orange-500 transform rotate-45" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24"><path d="M7 17l10-10M17 17V7H7"></path></svg>
+<!-- Duplicate for seamless loop -->
+<span class="text-white text-xl font-medium tracking-tight">Digital Strategy</span>
+<svg class="w-6 h-6 text-blue-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0l3.09 8.91L24 12l-8.91 3.09L12 24l-3.09-8.91L0 12l8.91-3.09z"></path></svg>
+<span class="text-white text-xl font-medium tracking-tight">Brand Strategy</span>
+<svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"></path><circle cx="9" cy="9" fill="currentColor" r="1"></circle><circle cx="15" cy="9" fill="currentColor" r="1"></circle></svg>
+<span class="text-white text-xl font-medium tracking-tight">Social Media</span>
+<svg class="w-6 h-6 text-orange-500 transform rotate-45" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24"><path d="M7 17l10-10M17 17V7H7"></path></svg>
+<!-- Second Set for seamless loop -->
+<span class="text-white text-xl font-medium tracking-tight">Digital Strategy</span>
+<svg class="w-6 h-6 text-blue-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0l3.09 8.91L24 12l-8.91 3.09L12 24l-3.09-8.91L0 12l8.91-3.09z"></path></svg>
+<span class="text-white text-xl font-medium tracking-tight">Brand Strategy</span>
+<svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"></path><circle cx="9" cy="9" fill="currentColor" r="1"></circle><circle cx="15" cy="9" fill="currentColor" r="1"></circle></svg>
+<span class="text-white text-xl font-medium tracking-tight">Social Media</span>
+<svg class="w-6 h-6 text-orange-500 transform rotate-45" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24"><path d="M7 17l10-10M17 17V7H7"></path></svg>
+<span class="text-white text-xl font-medium tracking-tight">Digital Strategy</span>
+<svg class="w-6 h-6 text-blue-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0l3.09 8.91L24 12l-8.91 3.09L12 24l-3.09-8.91L0 12l8.91-3.09z"></path></svg>
+<span class="text-white text-xl font-medium tracking-tight">Brand Strategy</span>
+<svg class="w-6 h-6 text-purple-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"></path><circle cx="9" cy="9" fill="currentColor" r="1"></circle><circle cx="15" cy="9" fill="currentColor" r="1"></circle></svg>
+<span class="text-white text-xl font-medium tracking-tight">Social Media</span>
+<svg class="w-6 h-6 text-orange-500 transform rotate-45" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24"><path d="M7 17l10-10M17 17V7H7"></path></svg>
+</div>
+</div>
+</section>
+<!-- END: MarqueeSection -->
+<!-- BEGIN: SkillsSection -->
+<section class="py-16 sm:py-24 overflow-hidden border-y border-slate-100" data-purpose="our-skills">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 sm:mb-16 text-center">
+<h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tighter">Our Skills</h2>
+<p class="text-slate-500 text-sm sm:text-base mt-2 sm:mt-4 font-medium uppercase tracking-widest opacity-60">The expertise we bring to every challenge</p>
+</div>
+<!-- Scrolling Row Wrapper -->
+<div class="space-y-4 sm:space-y-12">
+  <!-- Row 1: Sliding Right -->
+  <div class="relative overflow-hidden flex">
+  <div class="flex gap-4 sm:gap-8 items-center whitespace-nowrap px-4 sm:px-8" id="skills-track-1">
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-blue-50 text-blue-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-blue-100">UI/UX Design</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-green-50 text-green-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-green-100">Web Development</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-pink-50 text-pink-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-pink-100">Brand Identity</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-amber-50 text-amber-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-amber-100">Motion Graphics</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-purple-50 text-purple-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-purple-100">SEO Strategy</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-indigo-50 text-indigo-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-indigo-100">Content Strategy</span>
+  </div>
+  </div>
+  <!-- Row 2: Sliding Left -->
+  <div class="relative overflow-hidden flex">
+  <div class="flex gap-4 sm:gap-8 items-center whitespace-nowrap px-4 sm:px-8" id="skills-track-2">
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-orange-50 text-orange-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-orange-100">Digital Marketing</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-teal-50 text-teal-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-teal-100">Cloud Solutions</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-lime-50 text-lime-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-lime-100">Data Analysis</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-violet-50 text-violet-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-violet-100">Product Strategy</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-fuchsia-50 text-fuchsia-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-fuchsia-100">Illustration</span>
+  <span class="px-8 py-6 sm:px-20 sm:py-12 rounded-full bg-sky-50 text-sky-900 font-bold sm:font-black text-lg sm:text-4xl lg:text-5xl shadow-sm border border-sky-100">E-commerce</span>
+  </div>
+  </div>
+</div>
+</section>
+<script>
+  window.addEventListener('scroll', function() {
+    const track1 = document.getElementById('skills-track-1');
+    const track2 = document.getElementById('skills-track-2');
+    if (track1 && track2) {
+      const scrollPos = window.scrollY;
+      const speed = 0.3; // Increased speed slightly for more dramatic movement
+      
+      // Row 1: Slides Right as we scroll down
+      const xPos1 = (scrollPos * speed) - 400; 
+      track1.style.transform = `translateX(${xPos1}px)`;
+      
+      // Row 2: Slides Left as we scroll down
+      const xPos2 = -(scrollPos * speed) + 400;
+      track2.style.transform = `translateX(${xPos2}px)`;
+    }
+  });
+</script>
+<!-- END: SkillsSection -->
+
+<!-- BEGIN: SelectedWorkSection -->
+<section class="py-16 sm:py-24 bg-[#EFEFEF] overflow-hidden" data-purpose="selected-work">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 sm:mb-16 gap-6 sm:gap-8">
+      <div class="max-w-2xl text-center md:text-left mx-auto md:mx-0">
+        <h3 class="text-sm sm:text-base font-bold text-slate-800 mb-4 block">Our Work</h3>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-medium text-slate-800 leading-tight tracking-tight">
+          Selected Gallery
+        </h2>
+      </div>
+      <div class="w-full md:w-auto text-center">
+        <a href="work.html" class="inline-flex py-3 px-8 rounded-full bg-[#FC7B5E] text-white font-medium text-sm sm:text-[15px] transition items-center hover:scale-105 shadow-sm group">
+          More from our Gallery
+          <svg class="ml-2 w-5 h-5 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Image 1 -->
+      <a href="work.html" class="aspect-square bg-[#E03A96] p-6 relative group overflow-hidden flex flex-col block">
+        <div class="flex items-center space-x-2 bg-white px-2 py-1 absolute top-6 left-6 font-bold text-[#0066B3] text-xs">
+           <span class="w-4 h-4 bg-[#0066B3] inline-block mr-1"></span> SPARK MINDA
+        </div>
+        <div class="mt-auto z-10 w-full rounded-t-full bg-orange-100 pt-8 flex-1 flex flex-col justify-end overflow-hidden transform group-hover:scale-105 transition-transform">
+           <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600" class="w-full object-cover rounded-t-full" alt="Mizubi Brand Campaign - Creative Visual Identity by Desynr" loading="lazy">
+        </div>
+      </a>
+      
+      <!-- Image 2 -->
+      <a href="work.html" class="aspect-square relative group overflow-hidden block">
+        <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&q=80&w=800" alt="Spark Minda Passion Campaign Video Production - Desynr" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+        <div class="absolute inset-0 bg-black/40 flex flex-col p-8">
+           <div class="flex items-center space-x-2 bg-white px-2 py-1 w-max mb-auto font-bold text-[#0066B3] text-xs">
+              <span class="w-4 h-4 bg-[#0066B3] inline-block mr-1"></span> SPARK MINDA
+           </div>
+           <h3 class="text-white text-3xl font-bold mb-4 leading-tight">What is she missing on her road to passion?</h3>
+           <div>
+             <span class="bg-[#5AC46A] text-white px-4 py-2 rounded font-semibold text-sm inline-block shadow-sm">Watch now!</span>
+           </div>
+        </div>
+      </a>
+
+      <!-- Image 3 -->
+      <a href="work.html" class="aspect-square bg-[#5AC46A] relative group overflow-hidden p-8 flex flex-col block">
+         <div class="flex items-center justify-between mb-8">
+           <div class="flex items-center space-x-2 bg-white px-2 py-1 font-bold text-[#0066B3] text-xs">
+              <span class="w-4 h-4 bg-[#0066B3] inline-block mr-1"></span> SPARK MINDA
+           </div>
+         </div>
+         <h3 class="text-white text-2xl font-bold mb-auto text-center leading-snug">It's your last chance to<br>express your Passion</h3>
+         
+         <div class="border-2 border-green-200 bg-[#CFF7B2] rounded-xl p-4 transform -rotate-2 mx-auto shadow-md">
+            <p class="text-[#0066B3] font-bold text-center italic text-xl leading-snug">
+               & WIN BLUETOOTH<br>HEADPHONES
+            </p>
+         </div>
+         
+         <div class="mt-auto text-center transform group-hover:-translate-y-1 transition-transform">
+            <p class="text-white font-medium text-sm mb-2">Contest Closes Tomorrow!</p>
+            <span class="bg-white text-[#0066B3] px-4 py-1 font-bold text-sm inline-block shadow-sm">PARTICIPATE NOW!</span>
+         </div>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- END: SelectedWorkSection -->
+
+<!-- BEGIN: StatsSection -->
+<section class="py-16 sm:py-24 bg-white" data-purpose="impact-stats">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+      
+      <!-- Stat 1: Videos (Large) -->
+      <div class="md:col-span-8 bg-[#FAFAFA] rounded-3xl p-8 sm:p-12 flex flex-col justify-between border border-slate-100 group hover:shadow-xl transition-all duration-500 min-h-[320px]">
+        <div class="flex justify-between items-start">
+          <div class="bg-[#FC7B5E] w-12 h-12 rounded-xl flex items-center justify-center text-white shadow-lg shadow-[#FC7B5E]/20">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Growth Engine</span>
+        </div>
+        <div>
+          <div class="flex items-baseline">
+            <span class="text-7xl sm:text-8xl font-black text-slate-900 tracking-tighter transition-transform group-hover:scale-105 duration-500">+100</span>
+            <span class="text-2xl font-bold text-[#FC7B5E] ml-4 uppercase tracking-wider">Videos</span>
+          </div>
+          <p class="text-slate-500 mt-4 max-w-sm text-lg leading-relaxed">High-impact visual stories crafted with cinematic precision to capture attention and convert audiences.</p>
+        </div>
+      </div>
+
+      <!-- Stat 2: Brands (Tall) -->
+      <div class="md:col-span-4 md:row-span-2 bg-slate-900 rounded-3xl p-8 sm:p-10 flex flex-col justify-between group hover:shadow-2xl transition-all duration-500 min-h-[400px] text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-[#FC7B5E]/10 blur-3xl rounded-full"></div>
+        <div class="relative z-10 font-bold text-[#FC7B5E] uppercase tracking-widest text-[10px]">Partnerships</div>
+        <div class="relative z-10">
+          <div class="text-7xl font-black tracking-tighter mb-4 transition-transform group-hover:translate-x-2 duration-500">+10</div>
+          <h3 class="text-2xl font-bold mb-6 italic opacity-90 leading-tight">Strategic Brand Alignments</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Scaling businesses through long-term digital evolution and consistent market presence.</p>
+        </div>
+        <div class="relative z-10 pt-10 border-t border-white/10 mt-auto">
+          <a href="work.html" class="inline-flex items-center text-sm font-bold text-white group/btn">
+            View Success Stories 
+            <svg class="ml-2 w-4 h-4 transition-transform group-hover/btn:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Stat 3: Minds (Wide-ish) -->
+      <div class="md:col-span-8 bg-[#EBE9F7] rounded-3xl p-8 sm:p-10 flex flex-col sm:flex-row items-center gap-8 group hover:shadow-xl transition-all duration-500">
+        <div class="flex-1">
+          <div class="flex items-baseline mb-2">
+            <span class="text-6xl font-black text-slate-900 tracking-tighter">+5</span>
+            <span class="text-xl font-bold text-slate-600 ml-3 uppercase">Minds</span>
+          </div>
+          <p class="text-slate-600 text-base leading-relaxed">A specialized collective of designers, strategists, and tech innovators working as one.</p>
+        </div>
+        <div class="flex -space-x-4">
+          <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200"></div>
+          <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-300"></div>
+          <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-400"></div>
+          <div class="w-12 h-12 rounded-full border-4 border-white bg-brand-accent flex items-center justify-center text-white text-xs font-bold">+2</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- END: StatsSection -->
+<!-- BEGIN: ServicesListSection -->
+<section id="services" class="py-16 sm:py-24 bg-white border-t border-slate-100" data-purpose="services-list">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-10 md:gap-16 items-start">
+      <div class="text-center lg:text-left">
+        <span class="text-[10px] font-bold text-brand-accent mb-3 sm:mb-4 block uppercase tracking-[0.3em]">Our Services</span>
+        <h2 class="text-4xl sm:text-5xl lg:text-7xl font-black text-slate-900 leading-[1] tracking-tighter">
+          Let's build<br class="hidden sm:block">something<br class="hidden sm:block">that lasts
+        </h2>
+        <p class="mt-6 text-slate-500 font-medium max-w-sm mx-auto lg:mx-0">Comprehensive creative solutions tailored to elevate your brand's digital presence.</p>
+      </div>
+      <div class="lg:mt-0">
+        <ul class="divide-y divide-slate-100 sm:border-t sm:border-slate-100">
+          <li>
+            <a href="brand-strategy.html" class="group py-6 sm:py-8 flex items-center justify-between cursor-pointer transition-all duration-300 hover:bg-slate-50/50 -mx-4 px-4 overflow-hidden rounded-2xl sm:rounded-none">
+              <div class="flex items-center">
+                <span class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-brand-accent transition-colors">Brand Strategy</span>
+              </div>
+              <svg class="w-6 h-6 sm:w-8 sm:h-8 text-slate-300 group-hover:text-brand-accent transition-all duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+            </a>
+          </li>
+          <li>
+            <a href="digital-strategy.html" class="group py-6 sm:py-8 flex items-center justify-between cursor-pointer transition-all duration-300 hover:bg-slate-50/50 -mx-4 px-4 overflow-hidden rounded-2xl sm:rounded-none">
+              <div class="flex items-center">
+                <span class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-brand-accent transition-colors">Digital Strategy</span>
+              </div>
+              <svg class="w-6 h-6 sm:w-8 sm:h-8 text-slate-300 group-hover:text-brand-accent transition-all duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+            </a>
+          </li>
+          <li>
+            <a href="social-media.html" class="group py-6 sm:py-8 flex items-center justify-between cursor-pointer transition-all duration-300 hover:bg-slate-50/50 -mx-4 px-4 overflow-hidden rounded-2xl sm:rounded-none">
+              <div class="flex items-center">
+                <span class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-brand-accent transition-colors">Social Media</span>
+              </div>
+              <svg class="w-6 h-6 sm:w-8 sm:h-8 text-slate-300 group-hover:text-brand-accent transition-all duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+            </a>
+          </li>
+          <li>
+            <a href="content-creation-films.html" class="group py-6 sm:py-8 flex items-center justify-between cursor-pointer transition-all duration-300 hover:bg-slate-50/50 -mx-4 px-4 overflow-hidden rounded-2xl sm:rounded-none">
+              <div class="flex items-center">
+                <span class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-brand-accent transition-colors">Content & Film</span>
+              </div>
+              <svg class="w-6 h-6 sm:w-8 sm:h-8 text-slate-300 group-hover:text-brand-accent transition-all duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tech-platforms.html" class="group py-6 sm:py-8 flex items-center justify-between cursor-pointer transition-all duration-300 hover:bg-slate-50/50 -mx-4 px-4 overflow-hidden rounded-2xl sm:rounded-none">
+              <div class="flex items-center">
+                <span class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-brand-accent transition-colors">Tech Platforms</span>
+              </div>
+              <svg class="w-6 h-6 sm:w-8 sm:h-8 text-slate-300 group-hover:text-brand-accent transition-all duration-300 group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="projects" class="py-24 bg-white overflow-hidden border-t border-slate-100" data-purpose="strategic-alliances">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24 text-center">
+    <h2 class="text-3xl font-bold text-slate-900 mb-4">Our Clients</h2>
+    <p class="text-slate-500 max-w-2xl mx-auto text-sm leading-relaxed">Trusted by 10+ brands world-wide for creative excellence and strategic growth.</p>
+  </div>
+
+  <div class="relative h-[200px] w-full max-w-7xl mx-auto px-8">
+    <!-- Line 1 & 2 Combined into one continuous staggered snake -->
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG-20260619-WA0007.jpg" alt="Client Logo" class="snake-item" style="animation-delay: 0s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_124747.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -2.5s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125054.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -5s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125309.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -7.5s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125435.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -10s;">
+    
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125448.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -12.5s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125457.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -15s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125506.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -17.5s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125516.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -20s;">
+    <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125525.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -22.5s;">
+  </div>
+</section>
+<!-- END: ServicesSection -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-white pt-24 pb-12 border-t border-slate-100" data-purpose="main-footer">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <!-- Company Info -->
+      <div class="space-y-6">
+        <div class="flex items-center">
+          <a href="index.html" class="flex items-center">
+            <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-10 w-auto">
+          </a>
+        </div>
+        <p class="text-slate-500 text-sm leading-relaxed">
+          Empowering brands through innovative digital strategies and brilliant creative solutions. We turn your vision into measurable results.
+        </p>
+        <div class="flex space-x-4">
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-accent hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+          </a>
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-accent hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+          </a>
+          <a href="#" class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-brand-accent hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6">Quick Links</h4>
+        <ul class="space-y-4">
+          <li class=""><a href="index.html#services" class="text-sm text-slate-500 hover:text-brand-accent transition">Services</a></li>
+          <li class=""><a href="about.html" class="text-sm text-slate-500 hover:text-brand-accent transition">About Us</a></li>
+          <li class=""><a href="work.html" class="text-sm text-slate-500 hover:text-brand-accent transition">Projects</a></li>
+          <li class=""><a href="contact.html" class="text-sm text-slate-500 hover:text-brand-accent transition">Contact Us</a></li>
+        </ul>
+      </div>
+      <!-- Contact Info -->
+      <div>
+        <h4 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6">Contact Us</h4>
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <svg class="w-5 h-5 text-brand-accent mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+            <span class="text-sm text-slate-500">Pune, Maharashtra</span>
+          </li>
+          <li class="flex items-center">
+            <svg class="w-5 h-5 text-brand-accent mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+            <span class="text-sm text-slate-500">on request</span>
+          </li>
+          <li class="flex items-center">
+            <svg class="w-5 h-5 text-brand-accent mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+            <span class="text-sm text-slate-500">desynrstudio@gmail.com</span>
+          </li>
+        </ul>
+      </div>
+      <!-- Newsletter/CTA -->
+      <div>
+        <h4 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6">Stay Updated</h4>
+        <p class="text-sm text-slate-500 mb-4">Subscribe to our newsletter for the latest insights.</p>
+        <div class="flex">
+          <input type="email" placeholder="Email address" class="bg-slate-50 border-none rounded-l-lg px-4 py-2 text-sm w-full focus:ring-1 focus:ring-brand-accent">
+          <button class="bg-brand-dark text-white px-4 py-2 rounded-r-lg hover:bg-slate-800 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-slate-400 text-xs">© 2026 Desynr Agency. All rights reserved.</p>
+      <div class="flex space-x-6">
+        <a href="privacy-policy.html" class="text-xs text-slate-400 hover:text-slate-600">Privacy Policy</a>
+        <a href="terms-of-service.html" class="text-xs text-slate-400 hover:text-slate-600">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- END: Footer -->
+
+
+
+
+
+
+
+
+<!-- Navigation Scripts -->
+<script>
+  const trigger = document.getElementById('services-trigger');
+  const menu = document.getElementById('services-menu');
+
+  const toggleMenu = (e) => {
+    e.stopPropagation();
+    const isVisible = !menu.classList.contains('invisible');
+    if (isVisible) {
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    } else {
+      menu.classList.remove('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.add('opacity-100', 'visible', 'translate-y-0');
+    }
+  };
+
+  trigger.addEventListener('click', toggleMenu);
+
+  document.addEventListener('click', (e) => {
+    if (!menu.contains(e.target) && e.target !== trigger) {
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    }
+  });
+
+  // Mobile Menu Logic
+  const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+  const mobileMenuClose = document.getElementById('mobile-menu-close');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuToggle.addEventListener('click', () => {
+    mobileMenu.classList.remove('translate-x-full');
+  });
+
+  mobileMenuClose.addEventListener('click', () => {
+    mobileMenu.classList.add('translate-x-full');
+  });
+</script>
+</body></html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tech Platforms & Web Development | Scalable Digital Solutions | Desynr</title>
+  <meta name="description" content="Custom technology solutions and platform development that provide a foundation for scalable digital growth. Web, mobile, and AI solutions by Desynr.">
+  <link rel="canonical" href="https://desynr.studio/tech-platforms.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://desynr.studio/tech-platforms.html">
+  <meta property="og:title" content="Tech Platforms & Web Development | Scalable Digital Solutions | Desynr">
+  <meta property="og:description" content="Custom technology solutions and platform development that provide a foundation for scalable digital growth. Web, mobile, and AI solutions by Desynr.">
+  <meta property="og:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://desynr.studio/tech-platforms.html">
+  <meta property="twitter:title" content="Tech Platforms & Web Development | Scalable Digital Solutions | Desynr">
+  <meta property="twitter:description" content="Custom technology solutions and platform development that provide a foundation for scalable digital growth. Web, mobile, and AI solutions by Desynr.">
+  <meta property="twitter:image" content="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png">
+
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://i.postimg.cc/ZqJgDzZD/IMG-20260617-214536.jpg">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#FF5C00">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0f172a',
+              accent: '#FF5C00',
+              light: '#f8fafc'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.9) translateY(20px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop-in {
+      animation: popIn 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    /* Snake Loop Animation for Logos */
+    @keyframes snake-horizontal {
+      0% { left: -200px; transform: scale(1); }
+      45% { left: 100%; transform: scale(1); }
+      47.5% { left: 105%; transform: scale(0.9); }
+      50% { left: 100%; transform: translate(0, 100px) scale(1); }
+      95% { left: -200px; transform: translate(0, 100px) scale(1); }
+      97.5% { left: -250px; transform: translate(0, 50px) scale(0.9); }
+      100% { left: -200px; transform: translate(0, 0) scale(1); }
+    }
+    .snake-item {
+      position: absolute;
+      animation: snake-horizontal 25s linear infinite;
+      height: 64px;
+      width: auto;
+      object-fit: contain;
+      will-change: left, transform;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+<!-- Header (Same as index.html) -->
+<header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-[200]" data-purpose="site-header">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center py-5">
+      <!-- Logo (Left) -->
+      <div class="flex items-center justify-start">
+        <a href="index.html" class="flex items-center">
+          <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-10 w-auto">
+        </a>
+      </div>
+      
+      <!-- Nav (Center) -->
+      <nav class="hidden md:flex justify-center items-center space-x-8 lg:space-x-12">
+        <div class="group py-5 static">
+          <button id="services-trigger" class="flex items-center text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition">
+            Services
+            <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+          </button>
+          <div id="services-menu" class="absolute top-[calc(100%+0px)] left-4 sm:left-6 lg:left-8 right-4 sm:right-6 lg:right-8 bg-white rounded-md shadow-2xl border border-slate-100 overflow-hidden opacity-0 invisible -translate-y-4 transition-all duration-300 z-[300]">
+            <div class="px-8 py-10 lg:p-12">
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10">
+                <a href="brand-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Brand Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Brands that stand out in crowded markets and stay relevant over time.</p>
+                </a>
+                <a href="digital-strategy.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Strategy</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Clear roadmaps for growth. Performance today, brand strength tomorrow.</p>
+                </a>
+                <a href="social-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Social Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Engage. Influence. Convert. Repeat.</p>
+                </a>
+                <a href="content-creation-films.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Content Creation & Film</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Stories that capture attention and convert it into action.</p>
+                </a>
+                <a href="digital-media.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Digital Media</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Every budget optimised for reach, impact, and returns.</p>
+                </a>
+                <a href="tech-platforms.html" class="group/item block p-6 rounded-md hover:bg-[#DE5E44]/5 transition-all duration-300 h-full text-left">
+                  <h4 class="text-lg font-bold text-slate-900 mb-1 group-hover/item:text-[#DE5E44] transition">Tech Platforms</h4>
+                  <p class="text-sm text-slate-500 leading-relaxed">Websites, mobile apps, marketing automation, AI-led solutions, and web services.</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="about.html">About</a>
+        <a class="text-[15px] font-medium text-slate-800 hover:text-[#DE5E44] transition py-5" href="work.html">Our Work</a>
+      </nav>
+      
+      <!-- Contact (Right) -->
+      <div class="flex items-center justify-end space-x-6">
+        <a href="contact.html" class="hidden sm:flex items-center group bg-[#DE5E44] text-white pl-6 pr-2 py-2 rounded-full text-[15px] font-medium hover:bg-[#c9533a] hover:shadow-lg transform transition-all duration-300 hover:scale-[1.03] active:scale-95">
+          <span>Contact us</span>
+          <span class="ml-3 bg-white text-[#DE5E44] rounded-full w-8 h-8 flex items-center justify-center transition-all duration-300 group-hover:rotate-45 group-hover:scale-110 shadow-sm">
+             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7V17" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <button id="mobile-menu-toggle" class="md:hidden p-2 text-slate-600 hover:text-[#DE5E44] transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Mobile Menu Drawer (Overlay) -->
+<div id="mobile-menu" class="fixed inset-0 bg-brand-dark z-[250] transform translate-x-full transition-transform duration-500 md:hidden flex flex-col">
+  <div class="p-6 flex justify-between items-center bg-white border-b border-slate-100">
+    <img src="https://i.postimg.cc/gcN274v3/desynr-logo-variation-bg-removed.png" alt="Desynr Logo" class="h-8 w-auto">
+    <button id="mobile-menu-close" class="p-2 text-slate-900">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg>
+    </button>
+  </div>
+  <div class="flex-1 overflow-y-auto px-6 py-12 bg-brand-dark text-white">
+    <nav class="space-y-10">
+      <div class="group">
+        <a href="index.html" class="text-4xl font-black text-white hover:text-brand-accent transition inline-block">Home</a>
+      </div>
+      <div class="space-y-6">
+        <h4 class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mb-4">Our Expertise</h4>
+        <div class="grid grid-cols-1 gap-y-4">
+          <a href="brand-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Brand Strategy</a>
+          <a href="digital-strategy.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Strategy</a>
+          <a href="social-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Social Media</a>
+          <a href="content-creation-films.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Content Creation</a>
+          <a href="digital-media.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Digital Media</a>
+          <a href="tech-platforms.html" class="text-xl font-bold text-white/80 hover:text-brand-accent transition">Tech Platforms</a>
+        </div>
+      </div>
+      <div class="flex flex-col space-y-6 border-t border-white/10 pt-10">
+        <a href="work.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Projects</a>
+        <a href="about.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">About Us</a>
+        <a href="contact.html" class="text-3xl font-bold text-white hover:text-brand-accent transition">Contact Us</a>
+      </div>
+    </nav>
+    <div class="mt-20 pt-10 border-t border-white/10">
+      <p class="text-slate-500 text-sm mb-6">Ready to start something brilliant?</p>
+      <a href="contact.html" class="block w-full bg-brand-accent text-white text-center py-5 rounded-2xl font-bold text-lg hover:bg-orange-600 transition shadow-xl shadow-brand-accent/20">Let's Talk</a>
+    </div>
+  </div>
+</div>
+<!-- END: MainHeader -->
+<main>
+  <!-- Hero Section -->
+  <section class="min-h-[75vh] lg:min-h-[85vh] flex items-center bg-white overflow-hidden py-10 md:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6 z-20">
+          <div class="flex items-center space-x-3 animate-pop-in opacity-0" style="animation-delay: 100ms">
+            <span class="w-2 h-2 rounded-full bg-brand-dark"></span>
+            <span class="text-sm font-black tracking-widest uppercase text-slate-900">Services</span>
+          </div>
+          <div class="relative inline-block animate-pop-in opacity-0" style="animation-delay: 200ms">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-black text-slate-900 tracking-tighter leading-none relative z-10 whitespace-nowrap">
+              Tech Platforms
+            </h1>
+            <!-- Decorative accents for title -->
+            <div class="absolute -right-8 top-1/2 -translate-y-1/2 flex space-x-1">
+              <div class="w-1.5 h-6 bg-[#FF725E] rounded-full rotate-12"></div>
+              <div class="w-1.5 h-8 bg-[#FF725E] rounded-full rotate-12 -translate-y-2"></div>
+              <div class="w-1.5 h-6 bg-[#FF725E] rounded-full rotate-12"></div>
+            </div>
+          </div>
+          <p class="text-lg md:text-xl text-slate-500 max-w-lg leading-relaxed font-medium animate-pop-in opacity-0" style="animation-delay: 300ms">
+            Websites, mobile apps, marketing automation, AI-led solutions, and web services that connect, automate, and scale.
+          </p>
+          <div class="pt-4 animate-pop-in opacity-0" style="animation-delay: 400ms">
+            <a href="contact.html" class="inline-flex items-center px-10 py-5 bg-[#FF725E] text-white rounded-full font-bold text-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-1">
+              Contact Us
+              <svg class="ml-3 w-6 h-6 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Content - Abstract Shapes -->
+        <div class="lg:col-span-5 relative flex justify-center items-center min-h-[400px] lg:min-h-[600px] w-full animate-pop-in opacity-0" style="animation-delay: 500ms">
+          <!-- Background Blobs -->
+          <div class="absolute w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-[#E0D7FF] rounded-full -right-20 lg:-right-32 top-10 blur-0"></div>
+          <div class="absolute w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-[#FFD966] rounded-full -bottom-10 right-0 lg:right-10 opacity-80 blur-0"></div>
+          
+          <!-- Floating Abstract Elements -->
+          <div class="relative z-10 w-full h-full">
+            <!-- Representing AI Chip -->
+            <div class="absolute top-10 left-0 md:left-10 bg-white p-4 rounded-3xl shadow-2xl border border-slate-100 flex items-center space-x-3 transform -rotate-6 animate-float hover:scale-110 transition-transform duration-500">
+              <div class="w-12 h-12 bg-[#FF725E]/10 rounded-xl flex items-center justify-center text-brand-accent font-black text-xl">AI</div>
+              <div class="space-y-1">
+                <div class="w-12 h-2 bg-slate-100 rounded-full"></div>
+                <div class="w-8 h-2 bg-slate-100 rounded-full"></div>
+              </div>
+            </div>
+
+            <!-- Representing Shopping Cart -->
+            <div class="absolute top-1/2 -translate-y-1/2 right-0 md:right-5 bg-white p-6 rounded-[2.5rem] shadow-2xl border border-slate-100 transform rotate-12 animate-float-delayed hover:scale-110 transition-transform duration-500">
+               <svg class="w-12 h-12 text-[#FF725E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                 <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+               </svg>
+            </div>
+
+            <!-- Representing Code Editor -->
+            <div class="absolute bottom-10 left-5 md:left-20 bg-slate-900 p-5 rounded-2xl shadow-2xl w-56 md:w-64 transform -rotate-3 animate-float hover:scale-110 transition-transform duration-500">
+               <div class="flex space-x-1.5 mb-3">
+                 <div class="w-2.5 h-2.5 rounded-full bg-red-500"></div>
+                 <div class="w-2.5 h-2.5 rounded-full bg-yellow-500"></div>
+                 <div class="w-2.5 h-2.5 rounded-full bg-green-500"></div>
+               </div>
+               <div class="space-y-2">
+                 <div class="w-full h-1.5 bg-slate-700 rounded-full"></div>
+                 <div class="w-3/4 h-1.5 bg-slate-700 rounded-full"></div>
+                 <div class="w-5/6 h-1.5 bg-slate-700 rounded-full"></div>
+               </div>
+            </div>
+            
+            <!-- Floating Squiggles -->
+            <div class="absolute top-20 right-20 text-[#D7BBFF] transform -rotate-45">
+              <svg width="60" height="40" viewBox="0 0 60 40" fill="none">
+                <path d="M5 35C15 5 25 35 35 5C45 35 55 5" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Digital Infrastructure -->
+  <section class="pt-32 pb-12 bg-white border-t border-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-2 gap-20 items-start">
+        <div class="relative reveal-on-scroll opacity-0">
+          <h2 class="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
+            Building the Digital Infrastructure <br class="hidden md:block">
+            <span class="relative inline-block">
+              for Growth
+              <svg class="absolute -right-14 top-[90%] w-24 h-12 text-brand-accent" viewBox="0 0 100 40" fill="none">
+                <path d="M10 5Q40 35 85 15" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <path d="M70 12L88 15L78 28" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </h2>
+        </div>
+        <div class="space-y-8 text-lg text-slate-600 leading-relaxed max-w-xl">
+          <p>
+            Without the right tech infrastructure, businesses struggle with <strong class="text-slate-900">scalability, inefficiencies, and disjointed customer experiences.</strong>
+          </p>
+          <p>
+            A well-designed tech platform <strong class="text-slate-900">doesn't just support your business—it accelerates it</strong>, enabling seamless customer interactions, automation, and data-driven decision-making.
+          </p>
+        </div>
+      </div>
+      <!-- Visual Banner -->
+      <div class="mt-16 h-48 md:h-64 rounded-[3rem] bg-[#FFB0C8] relative overflow-hidden flex items-center justify-center">
+        <!-- Abstract drops pattern -->
+        <div class="absolute inset-0 flex items-center justify-around opacity-90">
+          <div class="w-24 md:w-48 h-full bg-[#FF725E] rounded-full transform -translate-y-8"></div>
+          <div class="w-24 md:w-48 h-full bg-[#FF725E] rounded-full transform translate-y-8"></div>
+          <div class="w-24 md:w-48 h-full bg-[#FF725E] rounded-full transform -translate-y-4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: How we build -->
+  <section class="pb-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+        <div class="relative pt-0 reveal-on-scroll opacity-0">
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-[1.1] relative pr-12">
+            How we build tech platforms that scale
+            <svg class="absolute -right-6 top-1/2 -translate-y-1/2 w-24 h-12 text-brand-accent hidden lg:block" viewBox="0 0 100 40" fill="none">
+              <path d="M10 10Q50 40 90 10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+              <path d="M80 20L92 8L78 5" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h2>
+        </div>
+        <div class="divide-y divide-slate-100 border-t border-slate-100">
+          <div class="group py-6 flex justify-between items-center cursor-pointer hover:pl-4 transition-all duration-300 reveal-on-scroll opacity-0">
+            <span class="text-xl md:text-2xl font-bold text-slate-900">1. Defining the Digital Stack</span>
+            <span class="text-2xl md:text-3xl transform group-hover:translate-x-2 transition-transform">→</span>
+          </div>
+          <div class="group py-6 flex justify-between items-center cursor-pointer hover:pl-4 transition-all duration-300 reveal-on-scroll opacity-0">
+            <span class="text-xl md:text-2xl font-bold text-slate-900">2. eCommerce, Web & App Ecosystems</span>
+            <span class="text-2xl md:text-3xl transform group-hover:translate-x-2 transition-transform">→</span>
+          </div>
+          <div class="group py-6 flex justify-between items-center cursor-pointer hover:pl-4 transition-all duration-300 reveal-on-scroll opacity-0">
+            <span class="text-xl md:text-2xl font-bold text-slate-900">3. AI, Automation & Martech Integration</span>
+            <span class="text-2xl md:text-3xl transform group-hover:translate-x-2 transition-transform">→</span>
+          </div>
+          <div class="group py-6 flex justify-between items-center cursor-pointer hover:pl-4 transition-all duration-300 reveal-on-scroll opacity-0">
+            <span class="text-xl md:text-2xl font-bold text-slate-900">4. Security, Performance & Optimization</span>
+            <span class="text-2xl md:text-3xl transform group-hover:translate-x-2 transition-transform">→</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Our Clients -->
+  <section id="projects" class="py-24 bg-white overflow-hidden border-t border-slate-100" data-purpose="strategic-alliances">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24 text-center">
+      <h2 class="text-3xl font-bold text-slate-900 mb-4">Our Clients</h2>
+      <p class="text-slate-500 max-w-2xl mx-auto text-sm leading-relaxed">Trusted by 10+ brands world-wide for creative excellence and strategic growth.</p>
+    </div>
+
+    <div class="relative h-[200px] w-full max-w-7xl mx-auto px-8">
+      <!-- Line 1 & 2 Combined into one continuous staggered snake -->
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG-20260619-WA0007.jpg" alt="Client Logo" class="snake-item" style="animation-delay: 0s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_124747.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -2.5s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125054.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -5s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125309.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -7.5s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125435.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -10s;">
+      
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125448.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -12.5s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125457.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -15s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125506.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -17.5s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125516.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -20s;">
+      <img src="https://ik.imagekit.io/desynrstudio/Desynr%20website/Logos/IMG_20260619_125525.jpg" alt="Client Logo" class="snake-item" style="animation-delay: -22.5s;">
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-brand-dark text-white pt-32 pb-20 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-20 pb-20 border-b border-white/10">
+      <div>
+        <h2 class="text-6xl md:text-7xl font-bold mb-10 tracking-tight">Let's create<br>impact together.</h2>
+        <a href="mailto:desynrstudio@gmail.com" class="text-2xl md:text-4xl font-medium border-b-2 border-brand-accent pb-2 hover:text-brand-accent transition">desynrstudio@gmail.com</a>
+      </div>
+      <div class="grid grid-cols-2 gap-10">
+        <div class="space-y-6">
+          <h4 class="text-slate-400 font-bold uppercase tracking-widest text-xs">Navigation</h4>
+          <ul class="space-y-4 text-lg">
+            <li><a href="index.html" class="hover:text-brand-accent transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-brand-accent transition">About Us</a></li>
+            <li><a href="work.html" class="hover:text-brand-accent transition">Projects</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Careers</a></li>
+          </ul>
+        </div>
+        <div class="space-y-6">
+          <h4 class="text-slate-400 font-bold uppercase tracking-widest text-xs">Connect</h4>
+          <ul class="space-y-4 text-lg">
+            <li><a href="#" class="hover:text-brand-accent transition">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Instagram</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Dribbble</a></li>
+            <li><a href="#" class="hover:text-brand-accent transition">Behance</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="pt-10 flex flex-col md:flex-row justify-between items-center text-slate-500 text-sm">
+      <p>&copy; 2026 Desynr. All rights reserved.</p>
+      <div class="flex space-x-8 mt-4 md:mt-0">
+        <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+        <a href="terms-of-service.html" class="hover:text-white transition">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Services Dropdown Logic
+  const trigger = document.getElementById('services-trigger');
+  const menu = document.getElementById('services-menu');
+  let isMenuOpen = false;
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    isMenuOpen = !isMenuOpen;
+    if (isMenuOpen) {
+      menu.classList.remove('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.add('opacity-100', 'visible', 'translate-y-0');
+    } else {
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (isMenuOpen && !menu.contains(e.target)) {
+      isMenuOpen = false;
+      menu.classList.add('opacity-0', 'invisible', '-translate-y-4');
+      menu.classList.remove('opacity-100', 'visible', 'translate-y-0');
+    }
+  });
+
+  // Mobile Menu Logic
+  const mobileToggle = document.getElementById('mobile-menu-toggle');
+  const mobileClose = document.getElementById('mobile-menu-close');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileToggle.addEventListener('click', () => {
+    mobileMenu.classList.remove('translate-x-full');
+  });
+
+  mobileClose.addEventListener('click', () => {
+    mobileMenu.classList.add('translate-x-full');
+  });
+
+  // Scroll Reveal Logic
+  const observerOptions = {
+    threshold: 0.1
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-pop-in');
+        entry.target.classList.remove('opacity-0');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+<style>
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 25s linear infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-6deg); }
+    50% { transform: translateY(-20px) rotate(-3deg); }
+  }
+  @keyframes float-delayed {
+    0%, 100% { transform: translateY(0) rotate(12deg); }
+    50% { transform: translateY(-15px) rotate(15deg); }
+  }
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  .animate-float-delayed {
+    animation: float-delayed 8s ease-in-out infinite;
+  }
+</style>
+
+</body>
+</html>
